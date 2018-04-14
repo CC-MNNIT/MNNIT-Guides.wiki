@@ -6,16 +6,16 @@
 
 ## First Year
 	
-* [Overall-Guides](overall-1)
-* [Academic-Guides](academics-1)
-* [Android-Dev](android-1)
-* [Web-Dev](web-dev-1)
-* [Open-Source-Dev](open-source-1)
-* [Game-Dev](game-dev-1)
-* [Java-Dev](java-dev-1)
-* [Python-Dev](python-dev-1)
-* [Competitive-Coding](competitive-coding-1)
-* [Some-Random-Tips :)](some-random-tips-1)
+* [Overall-Guides](1st-Year-Overall-Guides)
+* [Academic-Guides](1st-Year-Academics-Guide)
+* [Android-Dev](1st-Year-Android-dev)
+* [Web-Dev](1st-Year-Web-dev)
+* [Open-Source-Dev](1st-Year-Open-source)
+* [Game-Dev](1st-Year-Game-dev)
+* [Java-Dev](1st-Year-Java-dev)
+* [Python-Dev](1st-Year-Python-dev)
+* [Competitive-Coding](1st-Year-Competitive-coding-1)
+* [Some-Random-Tips :)](1st-Year-some-random-tips-1)
 
 
 ## Second Year
