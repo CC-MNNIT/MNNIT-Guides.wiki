@@ -1,61 +1,11 @@
-## MNNIT-Guides
+Hello everyone!
 
-<h1 align="center">
-	<img width="400" src="https://raw.githubusercontent.com/CC-MNNIT/MNNIT-Guides/master/MNNIT.png" alt="Awesome">
-	<br>
-	<br>
-</h1>
+You must be wondering what is MNNIT-Guides? And why is it for? Lets get it all one by one :p 
 
-<!--
-<p align="center">
-	<b>✨ MNNIT Computer Club <a href="https://github.com/CC-MNNIT/">Awesome</a> Resource Hub! ✨</b>
-</p>
-
-<br>
-
-<p align="center">
-	<a href="home.md">What is an MNNIT guides?</a>&nbsp;&nbsp;&nbsp;
-</p>
-
-<br>
-
-
-<h4 align="center">Support our work by contributing to guide and open source in general</h4>
-<br>
--->
-
-
-## Contents
-
-- [First Year](#First-Year)
-- [Second Year](#Second-Year)
-- [Third Year](#Third-Year)
-- [Final Year](#Final-Year)
-- [Contributions](#Contributions)
-- [License](#License)
-
-## First Year
-
-- [Node.js](https://github.com/sindresorhus/awesome-nodejs) - JavaScript runtime built on Chrome's V8 JavaScript engine.
-## Second Year
-
-- [Node.js](https://github.com/sindresorhus/awesome-nodejs) - JavaScript runtime built on Chrome's V8 JavaScript engine.
-
-## Third Year
-
-- [Node.js](https://github.com/sindresorhus/awesome-nodejs) - JavaScript runtime built on Chrome's V8 JavaScript engine.
-
-## Final Year
-
-- [Node.js](https://github.com/sindresorhus/awesome-nodejs) - JavaScript runtime built on Chrome's V8 JavaScript engine.
-
-## Contributions
-
-- [Node.js](https://github.com/sindresorhus/awesome-nodejs) - JavaScript runtime built on Chrome's V8 JavaScript engine.
-
-
-## License
-
-[![CC0](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-
-This is open source project managed by @MNNITComputerClub
+**MNNIT-Guides** is kind of a guide by MNNITians prepared by senior students to guide the juniors.
+At some point in life we all go through situations where we think that if we had done something in 
+some way then that would be better and it is very common, So we are making a guide for all years hoping 
+they don't stuck/waste their time going through unnecessary things rather they could perform even better 
+and best. 
+ 
+*Thank You :)*
