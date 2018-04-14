@@ -6,7 +6,7 @@
 
 ## First Year
 	
-* [Overall-Guides](./1st-Year-Guides/0.overall-guides.md)
+* [Overall-Guides](#overall)
 * [Academic-Guides](./1st-Year-Guides/academic-guides.md)
 * [Android-Dev](./1st-Year-Guides/android-dev.md)
 * [Web-Dev](./1st-Year-Guides/web-dev.md)
