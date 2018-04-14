@@ -1,8 +1,8 @@
 # Content
-- [First Year](first-year)
-- [Second Year](second-Year)
-- [Third Year](third-Year)
-- [Final Year](final-Year)
+- [First Year](1st-Year)
+- [Second Year](2nd-Year)
+- [Third Year](3rd-Year)
+- [Final Year](Final-Year)
 
 ## First Year
 	
