@@ -1,11 +1,8 @@
 # Contents
-
 - [First Year](#First-Year)
 - [Second Year](#Second-Year)
 - [Third Year](#Third-Year)
 - [Final Year](#Final-Year)
-- [Contributions](#Contributions)
-- [License](#License)
 
 ## First Year
 	
