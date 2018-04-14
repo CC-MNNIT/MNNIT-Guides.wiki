@@ -7,7 +7,7 @@
 ## First Year
 	
 * [Overall-Guides](overall-1)
-* [Academic-Guides](academics-1)
+* [Academic-Guides](1st Year Academics Guide)
 * [Android-Dev](android-1)
 * [Web-Dev](web-dev-1)
 * [Open-Source-Dev](open-source-1)
