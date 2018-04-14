@@ -1,4 +1,4 @@
-# Contents
+# Content
 - [First Year](#First-Year)
 - [Second Year](#Second-Year)
 - [Third Year](#Third-Year)
