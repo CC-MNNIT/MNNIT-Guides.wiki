@@ -1,8 +1,4 @@
-<h1 align="center">
-	<img width="400" src="https://raw.githubusercontent.com/CC-MNNIT/MNNIT-Guides/master/MNNIT.png" alt="Awesome">
-	<br>
-	<br>
-</h1>
+<h1 align="center"> Awesome MNNITians </h1> <br>
 
 Hello everyone!
 
