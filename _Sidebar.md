@@ -20,8 +20,8 @@
 * [Game-Dev](1st-Year-Game-dev)
 * [Java-Dev](1st-Year-Java-dev)
 * [Python-Dev](1st-Year-Python-dev)
-* [Competitive-Coding](1st-Year-Competitive-coding-1)
-* [Some-Random-Tips)](1st-Year-some-random-tips-1)
+* [Competitive-Coding](1st-Year-Competitive-coding)
+* [Some-Random-Tips)](1st-Year-some-random-tips)
 
 
 ## Second Year
@@ -34,7 +34,7 @@
 * [Game-Dev](2nd-Year-Game-dev)
 * [Java-Dev](2nd-Year-Java-dev)
 * [Python-Dev](2nd-Year-Python-dev)
-* [Competitive-Coding](2nd-Year-Competitive-coding-1)
+* [Competitive-Coding](2nd-Year-Competitive-coding)
 * [Internships](Internship-Guide)
 
 
@@ -48,7 +48,7 @@
 * [Game-Dev](3rd-Year-Game-dev)
 * [Java-Dev](3rd-Year-Java-dev)
 * [Python-Dev](3rd-Year-Python-dev)
-* [Competitive-Coding](3rd-Year-Competitive-coding-1)
+* [Competitive-Coding](3rd-Year-Competitive-coding)
 * [Placements](Placement-Guide)
 
 
@@ -62,5 +62,5 @@
 * [Game-Dev](Final-Year-Game-dev)
 * [Java-Dev](Final-Year-Java-dev)
 * [Python-Dev](Final-Year-Python-dev)
-* [Competitive-Coding](Final-Year-Competitive-coding-1)
+* [Competitive-Coding](Final-Year-Competitive-coding)
 * [Professional-Life](Professional-Life)
