@@ -1,8 +1,8 @@
-<span align="center">
+<h1 align="center">
 	<img width="400" src="https://raw.githubusercontent.com/CC-MNNIT/MNNIT-Guides/master/MNNIT.png" alt="Awesome">
 	<br>
 	<br>
-</span>
+</h1>
 
 # Content
 - [First Year](1st-Year)

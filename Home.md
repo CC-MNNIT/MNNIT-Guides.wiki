@@ -1,3 +1,9 @@
+<h1 align="center">
+	<img width="400" src="https://raw.githubusercontent.com/CC-MNNIT/MNNIT-Guides/master/MNNIT.png" alt="Awesome">
+	<br>
+	<br>
+</h1>
+
 Hello everyone!
 
 You must be wondering what is MNNIT-Guides? And why is it for? Lets get it all one by one :p 
