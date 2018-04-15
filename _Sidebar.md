@@ -1,3 +1,9 @@
+<span align="center">
+	<img width="400" src="https://raw.githubusercontent.com/CC-MNNIT/MNNIT-Guides/master/MNNIT.png" alt="Awesome">
+	<br>
+	<br>
+</span>
+
 # Content
 - [First Year](1st-Year)
 - [Second Year](2nd-Year)
