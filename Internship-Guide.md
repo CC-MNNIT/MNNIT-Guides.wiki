@@ -26,13 +26,13 @@ Dr. Shashank Srivastava	shashank12@mnnit.ac.in			0532-2271351
 
 
 Student Coordinators:
-Name					E-mail					Branch		Reg No.		Phone No.		Tracks							
-Mayank Pratap		mayank7860@gmail.com		IT			20148057	7080164049		Machine Learning	
-Jatin Narula		jatin.jt.narula@gmail.com	CSE			20142008	8853219641		Android	
-Juhi Agrawal		juhi.agrawal0604@gmail.com	CSE			20144071					CC	
-Tushar Agrawal		agrawaltushar63@gmail.com	CSE			20144048	7408284972		Web Development	
-Nikhil Agarwal 		nikil.agar@gmail.com		CSE			20144092	8953563848		Java Development	
-Shivam Tanay		shivamtanay@gmail.com		IT			20148104	9792671308		CC	  
+Name					E-mail					Branch		Reg No.		Phone No.		Tracks	<br>						
+Mayank Pratap		mayank7860@gmail.com		IT			20148057	7080164049		Machine Learning <br>	
+Jatin Narula		jatin.jt.narula@gmail.com	CSE			20142008	8853219641		Android	<br>
+Juhi Agrawal		juhi.agrawal0604@gmail.com	CSE			20144071					CC	<br>
+Tushar Agrawal		agrawaltushar63@gmail.com	CSE			20144048	7408284972		Web Development	<br>
+Nikhil Agarwal 		nikil.agar@gmail.com		CSE			20144092	8953563848		Java Development <br>	
+Shivam Tanay		shivamtanay@gmail.com		IT			20148104	9792671308		CC	  <br>
 
 
   
